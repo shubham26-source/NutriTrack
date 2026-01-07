@@ -96,12 +96,6 @@ NutriTrack is a sophisticated nutrition tracking web application that demonstrat
 <img width="1919" height="875" alt="image" src="https://github.com/user-attachments/assets/429c194a-fec9-46ff-9a27-0c1430bf187b" />
 
 
-## 🚀 Quick Start
-
-### Prerequisites
-- Python 3.11+
-- USDA API Key ([Get one here](https://fdc.nal.usda.gov/api-guide.html))
-- Google Gemini API Key ([Get one here](https://makersuite.google.com/app/apikey))
 
 ## 📄 License
 
